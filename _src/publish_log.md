@@ -13,3 +13,4 @@
 - 2026-11-28 | (사례 8편, 사장님 승인) case-seventeen-moojiktiger-mirror-keyring / case-footjoy-waterproof-wash-pouch / case-keekni-face-plush-pouch / case-titleist-drawer-gift-package / case-monsterg-tumbler-gift-package / case-goodneighbors-campaign-ring / case-nct127-winter-special-md / case-sportstribe-soccer-leather-nametag | 2711907
 - 2026-11-29 | beauty-collab-goods-plush-pouch-acrylic-keyring / acrylic-mirror-keyring-gwp-production / golf-new-year-membership-kit-composition | 루틴
 - 2026-11-30 | beauty-seasonal-plush-pouch-goods-composition / beauty-seasonal-goods-calendar-schedule / exhibition-expo-giveaway-goods-guide | 루틴
+- 2026-12-01 | beauty-expo-vip-gift-giveaway-composition / cosmetics-pouch-sample-inspection-points / company-anniversary-employee-goods-guide | 루틴
