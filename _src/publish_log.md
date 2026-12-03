@@ -16,3 +16,4 @@
 - 2026-12-01 | beauty-expo-vip-gift-giveaway-composition / cosmetics-pouch-sample-inspection-points / company-anniversary-employee-goods-guide | 루틴
 - 2026-12-01 | hotel-resort-promotion-goods-recommendation / hotel-souvenir-signature-goods-production / resort-gift-with-purchase-goods-production | 수동(호텔·리조트 집중 첫날 추가 발행, Workflow 작성·검수)
 - 2026-12-02 | beauty-goods-quote-request-six-items / hotel-welcome-kit-composition-schedule / hotel-resort-vip-membership-kit-composition | 루틴
+- 2026-12-03 | beauty-goods-domestic-vs-china-production / golf-resort-cc-locker-room-supplies-goods / resort-poolside-beach-goods-summer-schedule | 루틴
