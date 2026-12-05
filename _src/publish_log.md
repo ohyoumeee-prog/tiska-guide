@@ -18,3 +18,4 @@
 - 2026-12-02 | beauty-goods-quote-request-six-items / hotel-welcome-kit-composition-schedule / hotel-resort-vip-membership-kit-composition | 루틴
 - 2026-12-03 | beauty-goods-domestic-vs-china-production / golf-resort-cc-locker-room-supplies-goods / resort-poolside-beach-goods-summer-schedule | 루틴
 - 2026-12-04 | beauty-overseas-expansion-goods-production-four-items / hotel-banquet-event-return-gifts-composition / hotel-fb-cafe-bakery-goods-four-items | 루틴
+- 2026-12-05 | beauty-launch-welcome-kit-package-four-items / hotel-logo-application-methods-comparison / hotel-gift-shop-retail-goods-md-planning | 루틴
