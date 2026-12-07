@@ -21,3 +21,4 @@
 - 2026-12-05 | beauty-launch-welcome-kit-package-four-items / hotel-logo-application-methods-comparison / hotel-gift-shop-retail-goods-md-planning | 루틴
 - 2026-12-06 | beauty-tumbler-sleeve-bottle-pouch-gwp-four-items / hotel-resort-goods-quote-request-six-items / hotel-chain-multi-property-goods-bulk-production | 루틴
 - 2026-12-07 | beauty-sticker-card-package-goods-four-items / hotel-amenity-travel-kit-pouch-three-specs / resort-kids-family-program-goods-three-items | 루틴
+- 2026-12-07 | beauty-promotion-goods-pouch-keyring-mirror-gift-set | 사장님 요청(추가 1편)
