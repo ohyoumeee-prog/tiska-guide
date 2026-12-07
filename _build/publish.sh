@@ -65,6 +65,6 @@ if [ "$fail" != "0" ]; then echo "규칙 검사 실패 — 커밋하지 않음";
 echo "== 4) 커밋·푸시"
 git add -A
 if git diff --cached --quiet; then echo "커밋할 변경 없음"; exit 0; fi
-git -c user.name="${GIT_AUTHOR_NAME:-ohyoumeee-prog}" -c user.email="${GIT_AUTHOR_EMAIL:-ohyoumeee-prog@users.noreply.github.com}" commit -q -m "$MSG" -m "Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>"
+git -c user.name="${GIT_AUTHOR_NAME:-ohyoumeee-prog}" -c user.email="${GIT_AUTHOR_EMAIL:-ohyoumeee-prog@users.noreply.github.com}" commit -q -m "$MSG" -m "Co-Authored-By: ${CO_AUTHOR:-Claude Fable 5.1 <noreply@anthropic.com>}"
 git push origin HEAD:main
 echo "완료: $(git log -1 --format='%h %s')"
