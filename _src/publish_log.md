@@ -25,3 +25,4 @@
 - 2026-12-07 | youtuber-creator-channel-goods-production-guide / ott-drama-goods-popup-store-md-production / content-ip-goods-manufacturer-checklist-six-items | 수동(사장님 요청 — 크리에이터·OTT 콘텐츠 굿즈 시리즈 시작, WRITING_GUIDE 4-4절)
 - 2026-12-08 | beauty-store-staff-employee-goods-three-items / hotel-resort-staff-service-goods-three-items / creator-subscriber-event-anniversary-goods-three-items | 루틴
 - 2026-12-09 | beauty-brand-guide-pouch-design-five-checks / hotel-resort-seasonal-promotion-goods-calendar-four-seasons / ott-drama-popup-store-md-schedule-five-steps | 루틴
+- 2026-12-10 | beauty-gwp-pouch-structure-cushion-divider-plush / hotel-foreign-guest-overseas-chain-souvenir-three-items / creator-channel-mascot-plush-doll-keyring-five-steps | 루틴
