@@ -26,3 +26,4 @@
 - 2026-12-08 | beauty-store-staff-employee-goods-three-items / hotel-resort-staff-service-goods-three-items / creator-subscriber-event-anniversary-goods-three-items | 루틴
 - 2026-12-09 | beauty-brand-guide-pouch-design-five-checks / hotel-resort-seasonal-promotion-goods-calendar-four-seasons / ott-drama-popup-store-md-schedule-five-steps | 루틴
 - 2026-12-10 | beauty-gwp-pouch-structure-cushion-divider-plush / hotel-foreign-guest-overseas-chain-souvenir-three-items / creator-channel-mascot-plush-doll-keyring-five-steps | 루틴
+- 2026-12-11 | beauty-gwp-bag-reusable-cooler-shoe-pouch-three-items / hotel-goods-sample-inspection-five-checks / ott-drama-still-cut-acrylic-stand-photo-keyring-four-checks | 루틴
