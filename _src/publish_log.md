@@ -29,3 +29,4 @@
 - 2026-12-11 | beauty-gwp-bag-reusable-cooler-shoe-pouch-three-items / hotel-goods-sample-inspection-five-checks / ott-drama-still-cut-acrylic-stand-photo-keyring-four-checks | 루틴
 - 2026-12-12 | beauty-goods-design-proof-revision-four-steps / hotel-guest-gift-travel-organizer-carrier-pouch-passport-case-three-items / creator-fan-meeting-offline-event-goods-fan-photo-keyring-film-camera | 루틴
 - 2026-12-13 | beauty-gwp-pouch-reorder-additional-production-four-checks / hotel-resort-goods-quantity-planning-four-uses / ott-drama-press-conference-screening-promo-giveaway-glove-ecobag-keyring | 루틴
+- 2026-12-14 | beauty-gwp-pouch-packaging-inspection-delivery-four-checks / hotel-resort-goods-design-file-logo-preparation-four-items / creator-channel-logo-catchphrase-goods-design-three-items | 루틴
