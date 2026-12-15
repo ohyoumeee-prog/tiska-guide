@@ -31,3 +31,4 @@
 - 2026-12-13 | beauty-gwp-pouch-reorder-additional-production-four-checks / hotel-resort-goods-quantity-planning-four-uses / ott-drama-press-conference-screening-promo-giveaway-glove-ecobag-keyring | 루틴
 - 2026-12-14 | beauty-gwp-pouch-packaging-inspection-delivery-four-checks / hotel-resort-goods-design-file-logo-preparation-four-items / creator-channel-logo-catchphrase-goods-design-three-items | 루틴
 - 2026-12-14 | case-drama-twelve-popup-store-md | 수동(사장님 승인 — 사례 초안 C18~C23 6편 승인, C21 당일 발행·나머지 5편은 루틴이 하루 1편)
+- 2026-12-15 | beauty-gwp-quantity-planning-four-conditions / hotel-resort-shower-gown-custom-production-four-checks / ott-original-series-popup-store-md-lineup-three-tiers / case-drama-gyeonu-seonnyeo-popup-store-md | 루틴
