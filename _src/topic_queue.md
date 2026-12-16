@@ -67,7 +67,7 @@
 - [OTT] 제작발표회·시사회·프로모션 증정 굿즈 — 장갑·에코백·키링, 증정용과 판매용 구분 (방송사·제작사 홍보 담당자) — ✅ 2026-12-13 ott-drama-press-conference-screening-promo-giveaway-glove-ecobag-keyring
 - [크리에이터] 채널 로고·유행어를 굿즈 도안으로 — 디자인 파일 준비와 무료 시안 진행 (채널 디자이너·편집자) — ✅ 2026-12-14 creator-channel-logo-catchphrase-goods-design-three-items
 - [OTT] OTT 오리지널 시리즈 팝업스토어 MD 라인업 — 가볍게 사는 품목·실사용 품목·소장형 품목 3단 구성 (IP 사업 담당자) — ✅ 2026-12-15 ott-original-series-popup-store-md-lineup-three-tiers
-- [크리에이터] MCN 소속 여러 채널의 굿즈 일괄 제작 — 채널별 도안·수량 배분·납품 일정 (MCN MD 담당자)
+- [크리에이터] MCN 소속 여러 채널의 굿즈 일괄 제작 — 채널별 도안·수량 배분·납품 일정 (MCN MD 담당자) — ✅ 2026-12-16 creator-mcn-multi-channel-goods-bulk-production-three-steps
 - [OTT] 종류가 많은 랜덤 굿즈(12종 등) 기획 — 종수·수량 배분과 포장 방식 (MD 기획자)
 - [크리에이터] 유튜버 굿즈 견적 요청서 — 처음 문의할 때 적을 6가지 (처음 제작하는 크리에이터)
 - [OTT] 드라마 굿즈 견적 요청서 — 작품 굿즈 문의 때 적을 6가지와 도안 사용 권한 확인 (처음 문의하는 제작사 담당자)
