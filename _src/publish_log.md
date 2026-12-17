@@ -33,3 +33,4 @@
 - 2026-12-14 | case-drama-twelve-popup-store-md | 수동(사장님 승인 — 사례 초안 C18~C23 6편 승인, C21 당일 발행·나머지 5편은 루틴이 하루 1편)
 - 2026-12-15 | beauty-gwp-quantity-planning-four-conditions / hotel-resort-shower-gown-custom-production-four-checks / ott-original-series-popup-store-md-lineup-three-tiers / case-drama-gyeonu-seonnyeo-popup-store-md | 루틴
 - 2026-12-16 | beauty-year-end-new-year-customer-thanks-kit-three-types / hotel-resort-winter-season-padded-blanket-travel-pouch-three-items / creator-mcn-multi-channel-goods-bulk-production-three-steps / case-drama-wooyoungwoo-goods-gloves | 루틴
+- 2026-12-17 | beauty-pouch-material-leather-boa-neoprene-three-types / hotel-resort-goods-domestic-vs-china-production-three-criteria / ott-drama-random-goods-twelve-types-quantity-packaging-three-criteria / case-amazingcre-unisex-shower-gown | 루틴
