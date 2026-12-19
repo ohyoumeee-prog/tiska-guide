@@ -70,7 +70,7 @@
 - [크리에이터] MCN 소속 여러 채널의 굿즈 일괄 제작 — 채널별 도안·수량 배분·납품 일정 (MCN MD 담당자) — ✅ 2026-12-16 creator-mcn-multi-channel-goods-bulk-production-three-steps
 - [OTT] 종류가 많은 랜덤 굿즈(12종 등) 기획 — 종수·수량 배분과 포장 방식 (MD 기획자) — ✅ 2026-12-17 ott-drama-random-goods-twelve-types-quantity-packaging-three-criteria
 - [크리에이터] 유튜버 굿즈 견적 요청서 — 처음 문의할 때 적을 6가지 (처음 제작하는 크리에이터) — ✅ 2026-12-18 creator-goods-quote-request-six-items
-- [OTT] 드라마 굿즈 견적 요청서 — 작품 굿즈 문의 때 적을 6가지와 도안 사용 권한 확인 (처음 문의하는 제작사 담당자)
+- [OTT] 드라마 굿즈 견적 요청서 — 작품 굿즈 문의 때 적을 6가지와 도안 사용 권한 확인 (처음 문의하는 제작사 담당자) — ✅ 2026-12-19 ott-drama-goods-quote-request-six-items
 - [크리에이터] 크리에이터 굿즈 샘플 검수 포인트 — 인쇄 색·자수·봉제·포장 (처음 제작하는 크리에이터)
 - [OTT] 해외 팬 대상 K-드라마 굿즈 — 12개국 유통·수출입 절차·해외 운송 지원 활용 (글로벌 IP 사업 담당자)
 - [크리에이터] 크리에이터 x 브랜드 콜라보 굿즈 — 리유저블백·타포린백·봉제 파우치 사례로 보는 구성 (브랜드 마케터·MCN)
