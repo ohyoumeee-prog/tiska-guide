@@ -36,3 +36,4 @@
 - 2026-12-17 | beauty-pouch-material-leather-boa-neoprene-three-types / hotel-resort-goods-domestic-vs-china-production-three-criteria / ott-drama-random-goods-twelve-types-quantity-packaging-three-criteria / case-amazingcre-unisex-shower-gown | 루틴
 - 2026-12-18 | beauty-lunar-new-year-valentine-season-gift-three-types / hotel-resort-goods-reorder-additional-production-four-checks / creator-goods-quote-request-six-items / case-titleist-beach-mesh-tote-bag | 루틴
 - 2026-12-19 | beauty-goods-schedule-backward-from-delivery-three-groups / hotel-resort-gift-box-sabari-structure-three-components / ott-drama-goods-quote-request-six-items / case-titleist-travel-organizer-2pc-set | 루틴
+- 2026-12-20 | beauty-gwp-pouch-size-mini-multi-laptop-three-types / hotel-resort-golf-package-gift-marker-towel-nametag-three-items / creator-goods-sample-inspection-four-checks | 루틴
