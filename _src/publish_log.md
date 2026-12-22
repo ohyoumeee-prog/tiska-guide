@@ -38,3 +38,4 @@
 - 2026-12-19 | beauty-goods-schedule-backward-from-delivery-three-groups / hotel-resort-gift-box-sabari-structure-three-components / ott-drama-goods-quote-request-six-items / case-titleist-travel-organizer-2pc-set | 루틴
 - 2026-12-20 | beauty-gwp-pouch-size-mini-multi-laptop-three-types / hotel-resort-golf-package-gift-marker-towel-nametag-three-items / creator-goods-sample-inspection-four-checks | 루틴
 - 2026-12-21 | beauty-popup-store-onsite-giveaway-mirror-keyring-sticker-cardwallet-three-items / hotel-resort-year-end-welcome-gift-card-package-drawer-box-wash-pouch-three-items / ott-overseas-fan-k-drama-goods-item-design-shipping-three-checks | 루틴
+- 2026-12-22 | beauty-tiered-gwp-mini-pouch-vip-card-package-tumbler-set-three-types / hotel-resort-spa-fitness-guest-goods-wrap-gown-cooling-towel-wash-bag-three-items / creator-brand-collab-goods-reusable-tarpaulin-plush-pouch-three-items | 루틴
