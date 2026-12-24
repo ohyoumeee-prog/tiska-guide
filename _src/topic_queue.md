@@ -75,7 +75,7 @@
 - [OTT] 해외 팬 대상 K-드라마 굿즈 — 12개국 유통·수출입 절차·해외 운송 지원 활용 (글로벌 IP 사업 담당자) — ✅ 2026-12-21 ott-overseas-fan-k-drama-goods-item-design-shipping-three-checks
 - [크리에이터] 크리에이터 x 브랜드 콜라보 굿즈 — 리유저블백·타포린백·봉제 파우치 사례로 보는 구성 (브랜드 마케터·MCN) — ✅ 2026-12-22 creator-brand-collab-goods-reusable-tarpaulin-plush-pouch-three-items
 - [OTT] 시즌 공개·종영 기념 한정 굿즈 패키지 — 싸바리 박스·카드 패키지 구성 (콘텐츠 마케팅 담당자) — ✅ 2026-12-23 ott-season-premiere-finale-limited-goods-package-box-card-acrylic-three-parts
-- [크리에이터] 채널 굿즈 재생산·추가 생산 — 승인 샘플 기준으로 다시 만들기와 재고 부담 줄이기 (채널 운영자)
+- [크리에이터] 채널 굿즈 재생산·추가 생산 — 승인 샘플 기준으로 다시 만들기와 재고 부담 줄이기 (채널 운영자) — ✅ 2026-12-24 creator-channel-goods-reorder-additional-production-approved-sample-three-steps
 - [OTT] 원작 캐릭터 굿즈 — 봉제 인형·쿠션·러그·마우스패드 캐릭터 IP 사례로 보는 품목 (IP 라이선스 담당자)
 - [크리에이터] 유튜버 굿즈 국내 생산과 중국 생산 — 품목·일정·수량 구간으로 고르는 기준 (크리에이터·MCN 구매 담당자)
 - [OTT] 촬영 종료 기념 스태프·출연진 선물 굿즈 — 담요·에코백·금속 뱃지 구성과 일정 (제작 PD·제작사 총무)
