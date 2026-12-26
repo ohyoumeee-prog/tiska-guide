@@ -77,7 +77,7 @@
 - [OTT] 시즌 공개·종영 기념 한정 굿즈 패키지 — 싸바리 박스·카드 패키지 구성 (콘텐츠 마케팅 담당자) — ✅ 2026-12-23 ott-season-premiere-finale-limited-goods-package-box-card-acrylic-three-parts
 - [크리에이터] 채널 굿즈 재생산·추가 생산 — 승인 샘플 기준으로 다시 만들기와 재고 부담 줄이기 (채널 운영자) — ✅ 2026-12-24 creator-channel-goods-reorder-additional-production-approved-sample-three-steps
 - [OTT] 원작 캐릭터 굿즈 — 봉제 인형·쿠션·러그·마우스패드 캐릭터 IP 사례로 보는 품목 (IP 라이선스 담당자) — ✅ 2026-12-25 ott-original-character-goods-plush-cushion-rug-mousepad-four-items
-- [크리에이터] 유튜버 굿즈 국내 생산과 중국 생산 — 품목·일정·수량 구간으로 고르는 기준 (크리에이터·MCN 구매 담당자)
+- [크리에이터] 유튜버 굿즈 국내 생산과 중국 생산 — 품목·일정·수량 구간으로 고르는 기준 (크리에이터·MCN 구매 담당자) — ✅ 2026-12-26 creator-goods-domestic-vs-china-production-three-criteria
 - [OTT] 촬영 종료 기념 스태프·출연진 선물 굿즈 — 담요·에코백·금속 뱃지 구성과 일정 (제작 PD·제작사 총무)
 
 ## [기업제안] 업종별 굿즈 제안 시리즈(2026-12-12 사장님 요청 — 아직 루틴이 고르는 표시가 아님. WRITING_GUIDE에 규칙 절 추가 후 사용). 실제 병원·회사·커피숍·백화점·패션·속옷 브랜드 이름은 글에 쓰지 않고 업종 이름으로만 쓴다
