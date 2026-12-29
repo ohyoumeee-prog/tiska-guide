@@ -45,3 +45,4 @@
 - 2026-12-26 | beauty-card-wallet-mirror-keyring-gwp-three-specs / hotel-resort-goods-reorder-additional-production-gown-organizer-three-steps / creator-goods-domestic-vs-china-production-three-criteria | 루틴
 - 2026-12-27 | beauty-collectible-random-gwp-shaker-tube-silicone-keyring-three-types / hotel-resort-goods-design-proof-revision-four-steps / ott-wrap-party-staff-cast-gift-goods-blanket-ecobag-badge-three-items | 루틴
 - 2026-12-28 | beauty-trial-supporters-kit-leather-pouch-sticker-set-cardwallet-three-items / hotel-resort-goods-delivery-schedule-fabric-pouch-other-three-groups / creator-overseas-subscriber-channel-goods-item-distribution-shipping-three-checks | 루틴
+- 2026-12-29 | beauty-gwp-pouch-logo-print-engrave-embroidery-three-methods / hotel-resort-golf-tournament-award-participation-gift-trophy-package-badge-glove-case-three-items / ott-variety-documentary-animation-content-goods-reusable-tarpaulin-plush-pouch-three-items | 루틴
